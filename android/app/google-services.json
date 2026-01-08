@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "824224380240",
+    "project_id": "poan-ai-assistant",
+    "storage_bucket": "poan-ai-assistant.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:824224380240:android:80e98586f0d95cab276855",
+        "android_client_info": {
+          "package_name": "com.example.ai_frontend"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqruUS-4GPqqO-700Lj9kUdOgtj_dp1GE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
